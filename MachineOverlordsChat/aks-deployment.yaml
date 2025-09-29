@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: machineoverlordschat-deployment
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: machineoverlordschat
+  template:
+    metadata:
+      labels:
+        app: machineoverlordschat
+    spec:
+      containers:
+      - name: machineoverlordschat
+        image: machineoverlordschat.azurecr.io/machineoverlordschat:v1
+        env:
+          - name: APP_MESSAGE
+            value: "Hello from Machine Overlords Chat!"
+        ports:
+        - containerPort: 8080

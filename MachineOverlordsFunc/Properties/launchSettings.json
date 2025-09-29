@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "MachineOverlordsFunc": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7104",
+      "launchBrowser": false
+    }
+  }
+}
